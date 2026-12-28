@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<rect width="1200" height="280" rx="32" fill="#141513"/>
+<g fill="#c0f747"><path d="M75 89h115v15H75zM75 132h180v15H75zM75 175h85v15H75z"/>
+<path d="M955 127v26m24-60v94m24-124v154m24-103v52m24-83v114m24-80v46m24-62v78m24-49v20" stroke="#c0f747" stroke-linecap="round" stroke-width="12"/></g>
+<text x="600" y="156" font-family="Helvetica,Arial,sans-serif" font-size="128" font-weight="bold" letter-spacing="-7" fill="#fbfbf8" text-anchor="middle">Combo</text>
+<text x="600" y="214" font-family="Helvetica,Arial,sans-serif" font-size="26" letter-spacing="5" fill="#c0f747" text-anchor="middle">VIDEO / AUDIO / TEXT</text>
+</svg>
